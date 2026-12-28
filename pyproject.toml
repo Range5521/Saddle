@@ -1,10 +1,12 @@
 [build-system]
-requires = ["setuptools>=69"]
+requires = ["setuptools>=77.0.3"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "saddle-harness"
-version = "0.1.12"
+version = "0.1.13"
+license = "LicenseRef-Saddle-Noncommercial-1.0"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.txt"]
 description = "Local project-level Harness management for coding agents"
 readme = "README.md"
 requires-python = ">=3.12"
