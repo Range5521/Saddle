@@ -1,0 +1,52 @@
+.team {
+  margin-bottom: 18px;
+}
+.team h2,
+.teamChecks,
+.teamChecks label {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.teamChecks {
+  flex-wrap: wrap;
+  gap: 12px 18px;
+}
+.teamChecks label {
+  margin: 0;
+  font-weight: 500;
+}
+.teamChecks input {
+  width: auto;
+}
+.teamRelation {
+  border-top: 1px solid var(--line);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+  gap: 12px;
+  padding: 14px 0;
+}
+.teamRelation small,
+.teamLimits b {
+  display: block;
+}
+.teamLimits {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(170px, 100%), 1fr));
+  gap: 12px;
+  padding: 15px;
+  background: #f4f8fe;
+  border-radius: 9px;
+}
+.teamLimits label {
+  margin: 0;
+  font-size: 13px;
+}
+.team h4 {
+  margin: 20px 0 12px;
+}
+@media (max-width: 660px) {
+  .teamRelation {
+    grid-template-columns: 1fr;
+  }
+}

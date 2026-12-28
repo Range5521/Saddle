@@ -1,0 +1,19 @@
+{
+  "name": "saddle-console",
+  "private": true,
+  "scripts": {
+    "build": "tsc --noEmit && esbuild src/main.tsx --bundle --minify --target=es2022 --outfile=../saddle/static/app.js --legal-comments=external"
+  },
+  "dependencies": {
+    "lucide-react": "^0.562.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "esbuild": "^0.27.0",
+    "prettier": "^3.10.3",
+    "typescript": "^5.9.3"
+  }
+}

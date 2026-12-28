@@ -1,0 +1,26 @@
+.integration .nodeInfo,
+.integrationPreview {
+  border-top: 1px solid var(--line);
+  padding: 12px 0;
+  margin-top: 12px;
+}
+.integration .nodeInfo div {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 4px;
+}
+.integrationPreview pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  background: #14223b;
+  color: #dceaff;
+  max-height: 340px;
+  overflow: auto;
+  border-radius: 8px;
+  padding: 16px;
+  line-height: 1.6;
+  font-size: 13px;
+}
+.integrationPreview button {
+  margin: 4px 8px 0 0;
+}

@@ -1,0 +1,213 @@
+.topology {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.topology header,
+.playTools,
+.runAlerts,
+.topology h2,
+.branchLane > div,
+.branchLane span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.topology select {
+  width: auto;
+  max-width: 100%;
+  min-width: 0;
+  text-overflow: ellipsis;
+}
+.playTools,
+.runAlerts {
+  margin: 14px 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+.playTools select {
+  margin-left: auto;
+}
+.runRail {
+  display: flex;
+  position: relative;
+  overflow: auto;
+  padding: 14px;
+  gap: 9px;
+  background: #f5f8fc;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+.runLink {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #bac6d6;
+}
+.runLink .lit,
+.branchLane.matched strong {
+  color: var(--blue);
+}
+.topology [data-tone] {
+  --tone: #107156;
+}
+.topology [data-tone="failed"] {
+  --tone: #b82e40;
+}
+.topology [data-tone="blocked"] {
+  --tone: #a24d0d;
+}
+.topology [data-tone="fallback"] {
+  --tone: #7540bc;
+}
+.runLink button {
+  color: var(--ink);
+  overflow-wrap: anywhere;
+  grid-template-columns: minmax(0, 1fr);
+  position: relative;
+  display: grid;
+  justify-content: stretch;
+  gap: 5px;
+  overflow: hidden;
+  width: 180px;
+  min-height: 98px;
+  text-align: left;
+  padding: 12px;
+  background: white;
+  white-space: normal;
+}
+.runLink button[aria-current] {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}
+.runLink button.future {
+  --tone: var(--muted);
+  border-style: dashed;
+  background: transparent;
+}
+.runLink button small,
+.runFocus b {
+  color: var(--tone);
+}
+.runLink button span {
+  font-variant-numeric: tabular-nums;
+  font-size: 12px;
+  color: var(--muted);
+}
+.runLink i {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 3px;
+  background: var(--tone);
+}
+.runFocus {
+  border-left: 3px solid var(--tone);
+  padding-left: 14px;
+  display: grid;
+  gap: 4px;
+  margin: 18px 0;
+  font-size: 13px;
+}
+.runFocus code {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.runAlerts button {
+  font-size: 12px;
+  min-height: 28px;
+  padding: 4px 10px;
+}
+.branchMap {
+  margin-top: 18px;
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+}
+.branchFlow {
+  display: grid;
+  grid-template-columns: minmax(90px, 16%) 1fr;
+  align-items: center;
+  margin: 12px 0;
+  font-size: 13px;
+}
+.branchFlow > b {
+  position: relative;
+  background: var(--ink);
+  color: white;
+  border-radius: 7px;
+  text-align: center;
+  padding: 10px;
+}
+.branchFlow > div {
+  min-width: 0;
+  border-left: 2px solid #cdd9eb;
+  margin-left: 14px;
+}
+.branchLane {
+  position: relative;
+  display: grid;
+  grid-template-columns: 30% 1fr;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  padding: 10px;
+  margin: 6px 0 6px 14px;
+}
+.branchLane:before {
+  content: "";
+  position: absolute;
+  left: -16px;
+  width: 16px;
+  border-top: 2px solid #cdd9eb;
+}
+.branchLane.matched {
+  background: #f1f6ff;
+  border-color: #bfd4fb;
+}
+.branchLane strong {
+  display: block;
+}
+.branchLane span {
+  padding: 4px 8px;
+  background: #f3f5f9;
+  color: #50647f;
+  border-radius: 4px;
+}
+.branchLane .visited {
+  background: #dce9ff;
+  color: #174fad;
+  font-weight: 600;
+}
+@media (max-width: 720px) {
+  .branchFlow,
+  .branchLane {
+    grid-template-columns: 1fr;
+  }
+  .playTools select {
+    margin-left: 0;
+  }
+  .topology header select {
+    width: 100%;
+  }
+  .runLink button {
+    color: var(--ink);
+    overflow-wrap: anywhere;
+    grid-template-columns: minmax(0, 1fr);
+    width: 156px;
+  }
+}
+
+.branchFlow > b::after {
+  content: "";
+  position: absolute;
+  left: 100%;
+  width: 16px;
+  top: 50%;
+  border-top: 2px solid #cdd9eb;
+}
+@media (max-width: 720px) {
+  .branchFlow > b::after {
+    display: none;
+  }
+}

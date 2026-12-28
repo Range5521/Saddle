@@ -1,0 +1,63 @@
+.traceTabs {
+  display: flex;
+  gap: 6px;
+  margin: 16px 0;
+  flex-wrap: wrap;
+}
+.traceTabs button[aria-pressed="true"] {
+  background: #e9f1ff;
+  color: #1e52bd;
+  border-color: #aec8f8;
+}
+.traceScroll {
+  overflow-x: auto;
+  margin-bottom: 12px;
+}
+.traceScroll table {
+  width: 100%;
+  white-space: nowrap;
+  border-collapse: collapse;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.traceScroll th,
+.traceScroll td {
+  padding: 12px;
+  border-bottom: 1px solid var(--line);
+}
+.traceScroll th {
+  background: #f3f7fe;
+  font-size: 13px;
+  color: #405775;
+}
+.traceScroll :is(th, td):first-child {
+  text-align: left;
+}
+.traceNode {
+  display: grid;
+  grid-template-columns: 28px minmax(120px, 1fr) 130px 130px 105px;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 0;
+  overflow-wrap: anywhere;
+}
+.traceNode strong {
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  width: 26px;
+  height: 26px;
+  color: #245edc;
+  background: #edf3ff;
+}
+.traceNode small:last-child {
+  text-align: right;
+}
+@media (max-width: 950px) {
+  .traceNode {
+    grid-template-columns: 28px 1fr auto;
+  }
+  .traceNode span {
+    grid-column: 2;
+  }
+}

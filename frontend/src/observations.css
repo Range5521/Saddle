@@ -1,0 +1,68 @@
+.observations .obsCards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+.obsCards section {
+  display: flex;
+  align-items: center;
+  padding: 16px;
+  gap: 14px;
+  color: var(--muted);
+  font-size: 13px;
+}
+.obsCards strong {
+  display: block;
+  font-size: 25px;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+.obsItem,
+.obsEvent,
+.obsPart {
+  border-top: 1px solid var(--line);
+  padding: 10px 0;
+}
+.obsItem .obsPart:first-of-type {
+  margin-top: 12px;
+}
+.obsPart b {
+  min-width: 92px;
+}
+.obsEvent {
+  display: grid;
+  grid-template-columns: 170px minmax(145px, 26%) 1fr;
+  gap: 10px;
+  font-size: 13px;
+  align-items: center;
+}
+.obsEvent span {
+  display: inline-block;
+  margin: 3px 6px 3px 0;
+  padding: 3px 8px;
+  color: #315485;
+  background: #eef4ff;
+  border-radius: 5px;
+}
+@media (max-width: 1050px) {
+  .observations .obsCards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .obsEvent {
+    grid-template-columns: 1fr;
+    gap: 3px;
+  }
+}
+@media (max-width: 580px) {
+  .obsCards section {
+    padding: 10px;
+    gap: 8px;
+  }
+  .observations .obsCards {
+    gap: 8px;
+  }
+  .obsCards .statIcon {
+    width: 26px;
+    height: 26px;
+  }
+}

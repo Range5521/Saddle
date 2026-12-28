@@ -1,0 +1,80 @@
+.projectGuide,
+.business {
+  margin-bottom: 18px;
+}
+.business h2,
+.projectGuide h2,
+.flowLine,
+.policyOptions,
+.policyOptions label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.flowLine,
+.policyOptions {
+  flex-wrap: wrap;
+  background: #f3f7fe;
+  padding: 12px 16px;
+  border-radius: 8px;
+  color: #305480;
+  gap: 18px;
+}
+.businessRow {
+  border-top: 1px solid var(--line);
+  padding: 16px 0;
+}
+.businessRow h3 small {
+  margin-left: 10px;
+}
+.policyOptions label {
+  margin: 0;
+  font-weight: 500;
+  font-size: 13px;
+}
+.policyOptions input {
+  width: auto;
+}
+.policyOptions input[type="number"] {
+  width: 88px;
+}
+.businessRow code {
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+.businessRow p {
+  font-size: 13px;
+}
+@media (max-width: 650px) {
+  .flowLine,
+  .policyOptions {
+    gap: 8px;
+  }
+  .policyOptions label {
+    flex-wrap: wrap;
+  }
+}
+
+.contract {
+  padding: 10px 16px;
+  background: #f8fafd;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  margin: 14px 0;
+}
+.contract .inlineOption {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: normal;
+}
+.contract .inlineOption input {
+  width: auto;
+}
+.contract summary {
+  color: #214ea6;
+  font-weight: 600;
+}
+.contract h4 {
+  margin: 18px 0 4px;
+}

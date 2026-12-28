@@ -1,0 +1,65 @@
+.arch {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 20px 24px;
+  margin: 16px 0;
+  overflow-wrap: anywhere;
+}
+.arch h3 {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 0;
+  color: var(--ink);
+}
+.arch svg,
+.arch strong {
+  color: var(--blue);
+}
+.arch code,
+.arch p,
+.arch small {
+  color: var(--muted);
+  font-size: 13px;
+}
+.arch small {
+  display: block;
+}
+.archFlow {
+  border-top: 1px solid var(--line);
+  padding-top: 14px;
+}
+.archChain {
+  margin-top: 8px;
+}
+.archRoute {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: 12px;
+  background: #f4f7fc;
+  padding: 10px 14px;
+  border-bottom: 2px solid white;
+}
+.archRoute div {
+  font-weight: 600;
+}
+.archRoute small {
+  font-weight: 400;
+}
+.routeWarning {
+  padding: 12px 16px;
+  color: #804808;
+  background: #fff6e6;
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 640px) {
+  .archRoute {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+  .arch {
+    padding: 14px;
+  }
+}
