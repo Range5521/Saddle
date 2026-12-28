@@ -14,6 +14,10 @@
 - **Find the node that blocked a run.** Select a recorded run to see the sequence of calls, elapsed time, retries and reasons for blocked calls. Replay reads the trace without calling the model again.
 - **Decide whether to keep a rule.** Compare results on the same task with and without a harness. Inspect failed cases before approving a revision.
 
+![Scan frontend, detect React and TypeScript, and review a local React harness draft](docs/demo/workbench.gif)
+
+**10-second walkthrough**　[Scan results](docs/demo/scan.png) → [Review a draft](docs/demo/review.png) · [Get v0.1.13 source](https://github.com/Range5521/Saddle/releases/tag/v0.1.13) · [Contribute](CONTRIBUTING.md)
+
 ## Quick start
 
 We tested on Windows with Python 3.14. The package requires Python 3.12 or later. The built UI is included. This walkthrough needs no Node.js installation, model key or client plugin.

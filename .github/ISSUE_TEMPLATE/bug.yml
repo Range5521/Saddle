@@ -1,0 +1,25 @@
+name: 故障反馈 · Bug report
+description: 报告扫描、审核或运行问题 · Report unexpected behavior
+body:
+  - type: markdown
+    attributes:
+      value: 请勿上传密钥、访问链接或真实项目数据。Remove credentials, session URLs and private data.
+  - type: input
+    id: environment
+    attributes:
+      label: 系统和版本 · OS, Saddle, Python, client
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 最小复现步骤 · Steps to reproduce
+      placeholder: 说明项目结构、审核状态和触发事件。Use synthetic examples.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 预期与实际结果 · Expected and actual results
+    validations:
+      required: true

@@ -14,6 +14,10 @@
 - **找到业务流程在哪一步被拦截。** 在「运行观测」选择一次调度，沿节点顺序查看耗时、重试次数和拦截原因。回放只读历史记录，不会重新请求模型。
 - **确认一条规则是否值得保留。** 在「效果评估」用同一任务对比启用前后的结果，检查失败用例，再决定是否批准改进草稿。
 
+![扫描 frontend，识别 React 与 TypeScript，生成待审核的 React Harness](docs/demo/workbench.gif)
+
+**10 秒看流程**　[查看扫描结果](docs/demo/scan.png) → [检查 React 草稿](docs/demo/review.png) · [下载 v0.1.13 源码](https://github.com/Range5521/Saddle/releases/tag/v0.1.13) · [参与贡献](CONTRIBUTING.md)
+
 ## 快速体验
 
 **推荐 Windows 和 Python 3.14。** 源码包要求 Python 3.12 及以上。仓库已包含构建好的前端，以下体验无需 Node.js、API Key 或编程工具插件。
